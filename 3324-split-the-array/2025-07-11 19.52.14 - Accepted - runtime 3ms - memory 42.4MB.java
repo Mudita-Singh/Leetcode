@@ -1,0 +1,16 @@
+class Solution {
+    public boolean isPossibleToSplit(int[] nums) {
+
+       Arrays.sort(nums);  // Sort the array
+
+        // Check if any number appears more than twice
+        for (int i = 0; i < nums.length - 2; i++) {
+            if (nums[i] == nums[i + 1] && nums[i] == nums[i + 2]) {
+                return false;
+            }
+        }
+
+        return true;
+                
+    }
+}

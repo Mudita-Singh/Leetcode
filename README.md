@@ -36,13 +36,15 @@ Personal repository of accepted [LeetCode](https://leetcode.com/u/Mudita-singh/)
 Each problem is stored in its own folder named after the problem ID and title slug:
 
 ```
-Leetcode_Solution/
+Leetcode/
 │
-├── 1346-check-if-n-and-its-double-exist/
-│   ├── 1346-check-if-n-and-its-double-exist.md                            # Problem statement & details
-│   └── 2026-08-29 21.59.00 - Accepted - runtime 3ms - memory 46.26MB.java  # Java solution source code
-│
-└── ...
+├── README.md
+└── src/
+    ├── 1346-check-if-n-and-its-double-exist/
+    │   ├── 1346-check-if-n-and-its-double-exist.md                            # Problem statement & details
+    │   └── 2026-08-29 21.59.00 - Accepted - runtime 3ms - memory 46.26MB.java  # Java solution source code
+    │
+    └── ...
 ```
 
 ---

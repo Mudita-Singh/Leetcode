@@ -15,16 +15,8 @@ Personal repository of accepted [LeetCode](https://leetcode.com/u/Mudita-singh/)
 | Metric | Details |
 | :--- | :--- |
 | **Profile** | [@Mudita-singh](https://leetcode.com/u/Mudita-singh/) |
-| **Total Solved** | **381** / 4,037 *(382 folders)* |
+| **Total Solved** | **381** / 4,037 |
 | **Primary Language** | ☕ **Java** (358) |
-
----
-
-## 🛠️ Main Languages Used
-
-- **Java**: 358 solutions
-- **MySQL**: 21 solutions
-- **JavaScript**: 2 solutions
 
 ---
 

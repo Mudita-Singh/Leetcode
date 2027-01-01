@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-Mudita--singh-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
   <img src="https://img.shields.io/badge/Language-Java%20%7C%20MySQL%20%7C%20JS-007396?style=for-the-badge&logo=java&logoColor=white" alt="Languages" />
-  <img src="https://img.shields.io/badge/Solved-304%20Problems-00b8a3?style=for-the-badge" alt="Solved Count" />
+  <img src="https://img.shields.io/badge/Solved-381%20Problems-00b8a3?style=for-the-badge" alt="Solved Count" />
 </p>
 
 Personal repository of accepted [LeetCode](https://leetcode.com/u/Mudita-singh/) solutions, featuring optimized algorithmic approaches and clean code structures.
@@ -15,19 +15,19 @@ Personal repository of accepted [LeetCode](https://leetcode.com/u/Mudita-singh/)
 | Metric | Details |
 | :--- | :--- |
 | **Profile** | [@Mudita-singh](https://leetcode.com/u/Mudita-singh/) |
-| **Total Solved** | **304** / 4,037 |
-| **Difficulty Breakdown** | 🟢 **Easy**: 169 &nbsp;|&nbsp; 🟡 **Medium**: 124 &nbsp;|&nbsp; 🔴 **Hard**: 11 |
+| **Total Solved** | **381** / 4,037 *(382 folders)* |
+| **Difficulty Breakdown** | 🟢 **Easy**: 226 &nbsp;|&nbsp; 🟡 **Medium**: 140 &nbsp;|&nbsp; 🔴 **Hard**: 14 *(1 unparsed)* |
 | **Contest Rating** | **1,487** *(Global Rank: 425,672)* |
 | **Active Days** | **174 Days** *(Max Streak: 37)* |
-| **Primary Language** | ☕ **Java** (280+) |
+| **Primary Language** | ☕ **Java** (358) |
 
 ---
 
 ## 🛠️ Main Languages Used
 
-- **Java**: 281+ solutions
-- **MySQL**: 21+ solutions
-- **JavaScript**: 2+ solutions
+- **Java**: 358 unique problems *(359 files)*
+- **MySQL**: 21 solutions
+- **JavaScript**: 2 solutions
 
 ---
 
@@ -49,7 +49,7 @@ Leetcode_Solution/
 
 ## 🔄 Automated Syncing
 
-New accepted solutions are auto-synced to GitHub using the [LeetSync](https://github.com/LeetSync/LeetSync) browser extension (existing historical solutions were initially exported with `leetcode-export` CLI).
+New accepted solutions are auto-synced to GitHub using the [LeetSync](https://github.com/LeetSync/LeetSync) browser extension. Historical solutions were exported with `leetcode-export` CLI and backfilled using `backfill.py`.
 
 <p align="center">
   <i>Happy Coding! 🚀</i>

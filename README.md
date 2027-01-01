@@ -49,7 +49,7 @@ Leetcode_Solution/
 
 ## 🔄 Automated Syncing
 
-Solutions are maintained and exported directly using `leetcode-export` CLI and auto-synced to GitHub.
+New accepted solutions are auto-synced to GitHub using the [LeetSync](https://github.com/LeetSync/LeetSync) browser extension (existing historical solutions were initially exported with `leetcode-export` CLI).
 
 <p align="center">
   <i>Happy Coding! 🚀</i>

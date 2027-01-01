@@ -22,7 +22,7 @@ Personal repository of accepted [LeetCode](https://leetcode.com/u/Mudita-singh/)
 
 ## 🛠️ Main Languages Used
 
-- **Java**: 358 unique problems *(359 files)*
+- **Java**: 358 solutions
 - **MySQL**: 21 solutions
 - **JavaScript**: 2 solutions
 

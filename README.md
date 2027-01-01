@@ -16,9 +16,6 @@ Personal repository of accepted [LeetCode](https://leetcode.com/u/Mudita-singh/)
 | :--- | :--- |
 | **Profile** | [@Mudita-singh](https://leetcode.com/u/Mudita-singh/) |
 | **Total Solved** | **381** / 4,037 *(382 folders)* |
-| **Difficulty Breakdown** | 🟢 **Easy**: 226 &nbsp;|&nbsp; 🟡 **Medium**: 140 &nbsp;|&nbsp; 🔴 **Hard**: 14 *(1 unparsed)* |
-| **Contest Rating** | **1,487** *(Global Rank: 425,672)* |
-| **Active Days** | **174 Days** *(Max Streak: 37)* |
 | **Primary Language** | ☕ **Java** (358) |
 
 ---
@@ -46,12 +43,6 @@ Leetcode/
     │
     └── ...
 ```
-
----
-
-## 🔄 Automated Syncing
-
-New accepted solutions are auto-synced to GitHub using the [LeetSync](https://github.com/LeetSync/LeetSync) browser extension. Historical solutions were exported with `leetcode-export` CLI and backfilled using `backfill.py`.
 
 <p align="center">
   <i>Happy Coding! 🚀</i>

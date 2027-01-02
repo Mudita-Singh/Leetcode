@@ -178,6 +178,18 @@ def language_to_extension(lang: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", key) or "txt"
 
 
+def ensure_java_util_import(code: str) -> str:
+    """Ensure Java source code starts with 'import java.util.*;' (idempotent)."""
+    if re.search(r"(?m)^\s*import\s+java\.util\.\*\s*;", code):
+        return code
+    newline = "\r\n" if "\r\n" in code else "\n"
+    pkg_match = re.search(r"(?m)^(\s*package\s+[^;]+;\s*)", code)
+    if pkg_match:
+        end = pkg_match.end()
+        return f"{code[:end]}{newline}{newline}import java.util.*;{newline}{newline}{code[end:].lstrip(chr(13) + chr(10))}"
+    return f"import java.util.*;{newline}{newline}{code.lstrip(chr(13) + chr(10))}"
+
+
 def scan_existing_repo(repo_dir: Path) -> Dict[str, List[Path]]:
     """
     Index all existing problem folders by problem titleSlug.
@@ -587,6 +599,8 @@ def run_backfill(
                     md_path.write_text(md_content, encoding="utf-8")
                     touched_files.append(md_path)
 
+                if ext == "java":
+                    code = ensure_java_util_import(str(code))
                 code_path.write_text(code, encoding="utf-8")
                 touched_files.append(code_path)
                 stats["written"] += 1

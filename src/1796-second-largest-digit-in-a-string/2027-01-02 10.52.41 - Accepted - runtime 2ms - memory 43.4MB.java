@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public int secondHighest(String s) {
         int first=-1 , second =-1;

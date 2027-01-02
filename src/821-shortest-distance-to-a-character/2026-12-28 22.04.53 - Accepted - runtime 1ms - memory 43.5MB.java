@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public int[] shortestToChar(String s, char c) {
 

@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public int[] finalPrices(int[] prices) {
         int[] ans = new int[prices.length];

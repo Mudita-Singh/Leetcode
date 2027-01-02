@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
 
     Long base = 31L;

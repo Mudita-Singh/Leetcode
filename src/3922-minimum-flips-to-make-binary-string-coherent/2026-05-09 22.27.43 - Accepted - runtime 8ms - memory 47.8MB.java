@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public int minFlips(String s) {
         int i = 0;

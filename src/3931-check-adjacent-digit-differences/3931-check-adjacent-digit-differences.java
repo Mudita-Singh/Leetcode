@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public boolean isAdjacentDiffAtMostTwo(String s) {
 

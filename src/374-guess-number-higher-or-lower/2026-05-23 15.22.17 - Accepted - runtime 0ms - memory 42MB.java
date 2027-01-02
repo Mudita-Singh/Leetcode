@@ -1,3 +1,5 @@
+import java.util.*;
+
 /** 
  * Forward declaration of guess API.
  * @param  num   your guess

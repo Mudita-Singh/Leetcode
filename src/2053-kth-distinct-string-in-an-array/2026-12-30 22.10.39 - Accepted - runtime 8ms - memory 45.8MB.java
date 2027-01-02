@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public String kthDistinct(String[] arr, int k) {
         HashMap<String , Integer> map = new HashMap<>();

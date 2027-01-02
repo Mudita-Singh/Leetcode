@@ -1,3 +1,5 @@
+import java.util.*;
+
 class MyHashSet {
 
     boolean[] arr; // = new int[1000001]

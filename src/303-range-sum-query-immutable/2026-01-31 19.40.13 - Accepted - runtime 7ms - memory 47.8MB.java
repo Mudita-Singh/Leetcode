@@ -1,3 +1,5 @@
+import java.util.*;
+
 class NumArray {
 
     int[] prefix;

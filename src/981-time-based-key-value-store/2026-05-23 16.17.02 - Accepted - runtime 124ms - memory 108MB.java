@@ -1,3 +1,5 @@
+import java.util.*;
+
 class TimeMap {
 
    HashMap<String , ArrayList<Pair>> map ;

@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public int[] shuffle(int[] nums, int n) {
         int[] arr = new int[2*n];

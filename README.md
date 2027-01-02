@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-Mudita--singh-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
   <img src="https://img.shields.io/badge/Language-Java%20%7C%20MySQL%20%7C%20JS-007396?style=for-the-badge&logo=java&logoColor=white" alt="Languages" />
-  <img src="https://img.shields.io/badge/Solved-381%20Problems-00b8a3?style=for-the-badge" alt="Solved Count" />
+  <img src="https://img.shields.io/badge/Solved-382%20Problems-00b8a3?style=for-the-badge" alt="Solved Count" />
 </p>
 
 Personal repository of accepted [LeetCode](https://leetcode.com/u/Mudita-singh/) solutions, featuring optimized algorithmic approaches and clean code structures.
@@ -15,8 +15,8 @@ Personal repository of accepted [LeetCode](https://leetcode.com/u/Mudita-singh/)
 | Metric | Details |
 | :--- | :--- |
 | **Profile** | [@Mudita-singh](https://leetcode.com/u/Mudita-singh/) |
-| **Total Solved** | **381** / 4,037 |
-| **Primary Language** | ☕ **Java** (358) |
+| **Total Solved** | **382** / 4,037 |
+| **Primary Language** | ☕ **Java** (359) |
 
 ---
 
